@@ -36,4 +36,4 @@ The original railway measurement data are not included in this repository due to
 
 Use the full manuscript title above and identify the exact tag or commit used. The initial published code snapshot is [V1.0.0](https://github.com/rookiehcb/ASPF/releases/tag/V1.0.0). See [CHANGELOG.md](CHANGELOG.md) for subsequent changes. Formal author, venue and DOI metadata are pending confirmation.
 
-The code is publicly accessible; a license for the authors' own code is pending authorization. Public access does not itself grant general reuse or redistribution rights. External code retains its upstream terms. See [Third-party notices](THIRD_PARTY_NOTICES.md).
+The original ASPF code and associated software documentation are released under the [MIT License](LICENSE). Third-party implementations and dependencies remain subject to their respective licenses; see [Third-party notices](THIRD_PARTY_NOTICES.md). The license does not grant access to or redistribution rights for the restricted railway measurement data.

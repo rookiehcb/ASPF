@@ -10,8 +10,9 @@
 - Apply a common finite issue mask across core comparison methods and across benchmark seeds; report exclusions explicitly.
 - Add regression tests for feedback indices and common-support evaluation.
 - Preserve the original V1.0.0 tag, core forecasting algorithms and archived measurement results.
+- Release the authors' original code under the MIT License and synchronize licensing metadata.
 
-Formal licensing and author citation metadata remain subject to author confirmation.
+Formal author citation and publication metadata remain pending confirmation.
 
 ## V1.0.0
 

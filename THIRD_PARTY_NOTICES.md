@@ -1,5 +1,7 @@
 # Third-party notices
 
+The [MIT License](LICENSE) covers the authors' original ASPF code and associated software documentation, not third-party software or restricted railway measurement data. External implementations and dependencies retain their own license terms.
+
 No upstream model source is bundled. The adapters target the archived revisions below. Obtain the required implementations from their upstream owners and observe their terms. A missing permission record is not a license grant. Upstream copyright notices apply to any obtained source.
 
 | Method | Upstream and revision | License evidence | Integration |

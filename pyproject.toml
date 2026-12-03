@@ -7,6 +7,7 @@ name = "aspf-rail"
 version = "1.0.1"
 description = "Radio map-assisted multi-horizon RSRP forecasting"
 requires-python = ">=3.9"
+license = {file = "LICENSE"}
 dependencies = ["numpy>=1.23", "pandas>=2.0", "scipy>=1.10", "scikit-learn>=1.5", "joblib", "threadpoolctl"]
 
 [project.optional-dependencies]
