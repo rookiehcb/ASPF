@@ -10,7 +10,7 @@ from .features import RadioMap,build_features
 from .motion import forecast,select_imm_noise
 from .experiment import combine,take,folds
 from .models import fit_branch,EXTENDED,SIX
-from .evaluation import equal_run_seed
+from .evaluation import equal_run_seed,common_prediction_mask
 
 def prepare_fold(runs,settings,held):
     ref=folds(settings['core'],[held])[held]
@@ -67,9 +67,10 @@ def main():
             arrival=records.loc[ref['issue'],'arrival'].to_numpy()
         scored=compare(raw,args.method,cfg,arrival)
     collection=[]
+    good=common_prediction_mask(ref['y'],scored)
     for seed,pred in scored.items():
         collection.append(pd.DataFrame({'run':args.held,'seed':seed,
-            'horizon':np.tile(HORIZONS,len(pred)),'signed_error':(pred-ref['y']).ravel()}))
+            'horizon':np.tile(HORIZONS,good.sum()),'signed_error':(pred[good]-ref['y'][good]).ravel()}))
     equal_run_seed(pd.concat(collection)).to_csv(args.output)
 if __name__=='__main__':
     main()

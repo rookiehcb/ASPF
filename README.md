@@ -6,7 +6,7 @@ ASPF combines position-conditioned radio map features with direct and offset-cen
 
 ## Installation and example
 
-Install from this checkout:
+Clone or download the repository, then run the following commands from its root (the directory containing `pyproject.toml`). Use a dedicated virtual environment. See [environment notes](docs/REPRODUCIBILITY.md) for the historical and smoke-test environments.
 
 ```sh
 python -m pip install .
@@ -19,10 +19,21 @@ aspf paper-evaluation --data observations.csv --config run.json --output outer-m
 
 The example files are generated from an analytic corridor and seeded noise. Use only model files you generated yourself. See [data format](docs/DATA_FORMAT.md), [experiment entry points](docs/PAPER_EXPERIMENTS.md), and [reproducibility](docs/REPRODUCIBILITY.md). Install the neural extra and prepare the relevant external core for optional neural comparisons.
 
+## Tests
+
+```sh
+python -m pip install '.[test]'
+python -m pytest -q
+```
+
+The core tests use synthetic inputs only. The optional neural comparisons require the `neural` extra and, where applicable, the external cores described in [EXTERNAL_CORES.md](docs/EXTERNAL_CORES.md).
+
 ## Data availability
 
 The original railway measurement data are not included in this repository due to data-sharing restrictions. The repository provides the implementation and experimental configurations of the proposed method and associated evaluation procedures. The synthetic example enables demonstration and software testing. Reproducing the reported numerical results requires authorized measurements and the associated evaluation inputs.
 
 ## Citation and licensing
 
-Use the full manuscript title above. The authors will provide formal author, venue and DOI metadata when available. Release licensing is pending author confirmation. External code retains its upstream terms. See [Third-party notices](THIRD_PARTY_NOTICES.md).
+Use the full manuscript title above and identify the exact tag or commit used. The initial published code snapshot is [V1.0.0](https://github.com/rookiehcb/ASPF/releases/tag/V1.0.0). See [CHANGELOG.md](CHANGELOG.md) for subsequent changes. Formal author, venue and DOI metadata are pending confirmation.
+
+The code is publicly accessible; a license for the authors' own code is pending authorization. Public access does not itself grant general reuse or redistribution rights. External code retains its upstream terms. See [Third-party notices](THIRD_PARTY_NOTICES.md).

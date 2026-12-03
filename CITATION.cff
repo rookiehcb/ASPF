@@ -4,3 +4,5 @@ title: "Level-Offset Decoupling for Radio Map-Assisted Multi-Horizon RSRP Foreca
 type: software
 authors:
   - name: "AUTHOR METADATA PENDING"
+repository-code: 'https://github.com/rookiehcb/ASPF'
+version: '1.0.1'

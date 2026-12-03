@@ -42,3 +42,19 @@ def reference_roles(issue):
         raise ValueError('Reference issue indices must be increasing')
     boundary=issue[int(len(issue)*.8)]
     return issue+30<boundary-29,issue>=boundary
+
+def validate_complete_arrivals(issued, arrival):
+    """Validate complete-target arrival indices on the one-second grid."""
+    issued = np.asarray(issued, dtype=float)
+    arrival = np.asarray(arrival, dtype=float)
+    if issued.ndim != 1 or arrival.shape != issued.shape:
+        raise ValueError('Arrival indices must match the one-dimensional issue array')
+    if not (np.isfinite(issued).all() and np.isfinite(arrival).all()):
+        raise ValueError('Issue and arrival indices must be finite')
+    if not (np.equal(issued, np.floor(issued)).all() and np.equal(arrival, np.floor(arrival)).all()):
+        raise ValueError('Issue and arrival indices must be integer seconds')
+    if np.any(np.diff(issued) <= 0):
+        raise ValueError('Issue indices must be strictly increasing')
+    if np.any(arrival < issued + int(HORIZONS.max())):
+        raise ValueError('Complete forecast feedback cannot arrive before the H30 target')
+    return arrival.astype(np.int64)
