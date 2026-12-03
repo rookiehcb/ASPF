@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aspf-rail"
+version = "0.1.0"
+description = "Radio map-assisted multi-horizon RSRP forecasting"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23", "pandas>=2.0", "scipy>=1.10", "scikit-learn>=1.5", "joblib", "threadpoolctl"]
+
+[project.optional-dependencies]
+neural = ["torch>=2.0"]
+
+[project.scripts]
+aspf = "aspf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,18 @@
+{
+  "history_seconds": 30,
+  "horizons_seconds": [
+    10,
+    20,
+    30
+  ],
+  "map": {
+    "bin_m": 100,
+    "max_gap_m": 300
+  },
+  "reference_split_fit_fraction": 0.8,
+  "residual_median_seconds": 10,
+  "minimum_residual_samples": 3,
+  "fit_only_scaling": true,
+  "direct_search": "SIX in models.py",
+  "duration_guard_seconds": 29
+}
