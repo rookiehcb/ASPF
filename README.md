@@ -32,6 +32,8 @@ The core tests use synthetic inputs only. The optional neural comparisons requir
 
 The original railway measurement data are not included in this repository due to data-sharing restrictions. The repository provides the implementation and experimental configurations of the proposed method and associated evaluation procedures. The synthetic example enables demonstration and software testing. Reproducing the reported numerical results requires authorized measurements and the associated evaluation inputs.
 
+See [Experiment protocol and additional results](docs/EXPERIMENT_PROTOCOL_AND_RESULTS.md) for the evaluation protocol, model settings, and supporting results.
+
 ## Citation and licensing
 
 Use the full manuscript title above and identify the exact tag or commit used. The initial published code snapshot is [V1.0.0](https://github.com/rookiehcb/ASPF/releases/tag/V1.0.0). See [CHANGELOG.md](CHANGELOG.md) for subsequent changes. Formal author, venue and DOI metadata are pending confirmation.
